@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ﻿# Formula Student Autonomous Stack 🏎️🤖
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
